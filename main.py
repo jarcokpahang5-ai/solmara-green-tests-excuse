@@ -7,7 +7,7 @@ Pure Python 3 standard library, deterministic, no network, fully self-contained.
 
 import os
 
-LINE = "The tests are green because they only test the code I wrote \u2014 users keep running the code I forgot to write."
+LINE = "The tests are green because they only cover the code I wrote \u2014 users keep running the code I forgot to write."
 
 
 def main():
